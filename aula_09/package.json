@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
+  },
+  "name": "senac-programador-sistemas",
+  "version": "1.0.0",
+  "description": "Apresentação do curso  - 10/11/2026",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mikaelmacedo0/senac-programador-sistemas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mikaelmacedo0/senac-programador-sistemas/issues"
+  },
+  "homepage": "https://github.com/mikaelmacedo0/senac-programador-sistemas#readme"
+}
